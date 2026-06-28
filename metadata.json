@@ -1,0 +1,6 @@
+{
+  "name": "ZYANX",
+  "description": "ZYANX is a premium, multi-provider AI Chat application with a beautiful minimal black and white UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

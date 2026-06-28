@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Premium Minimal Monochrome Z logo for ZYANX -->
+    <path
+        android:pathData="M32,32 L76,32 L32,76 L76,76"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+    <!-- Fine accent dot in the top right -->
+    <path
+        android:pathData="M76,32 M76,21 A3,3 0 1,1 75.9,21"
+        android:fillColor="#FFFFFF" />
+</vector>
